@@ -8,6 +8,12 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+### Added
+
+- `cedar.Options.ActionType` sets the Cedar entity type of request actions, so
+  engines can evaluate namespaced schemas such as `App::Action::"read"`
+  (ADR-0013). The default stays `Action`.
+
 ## [0.3.0] - 2026-12-11
 
 ### Changed

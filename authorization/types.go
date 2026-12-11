@@ -19,8 +19,9 @@ type Principal struct {
 }
 
 // Action identifies what the principal wants to do, for example "read". Its
-// Cedar entity type is always Action, so Action{ID: "read"} is the Cedar
-// entity Action::"read".
+// Cedar entity type is set by the authorizer: Action by default, so
+// Action{ID: "read"} is the Cedar entity Action::"read", or a namespaced type
+// such as App::Action (see cedar.Options.ActionType).
 type Action struct {
 	ID string
 }
