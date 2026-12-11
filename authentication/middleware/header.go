@@ -6,7 +6,7 @@ package middleware
 import (
 	"strings"
 
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 )
 
 // MaxAuthorizationBytes bounds Authorization values accepted by

@@ -26,8 +26,8 @@ library):
 | `github.com/beevik/etree` | `saml` | XML tree handling for signature validation |
 | `github.com/mattermost/xml-roundtrip-validator` | `saml` | Rejects XML that does not round-trip (signature-wrapping defence) |
 | `github.com/cedar-policy/cedar-go` | `authorization/cedar` | Cedar policy parsing and evaluation |
-| `github.com/justusschock/cache` | `metadata` | Cache contract for provider metadata |
-| `github.com/justusschock/distributed-coordination` | `session` | Leases with fencing tokens for refresh-token rotation |
+| `github.com/justusperillieux/cache` | `metadata` | Cache contract for provider metadata |
+| `github.com/justusperillieux/distributed-coordination` | `session` | Leases with fencing tokens for refresh-token rotation |
 
 ## Decision drivers
 
@@ -64,7 +64,7 @@ the table above, each imported only by the packages listed. The
 `authentication` (`TestMiddlewareUsesOnlyStandardLibrary`). Direct imports are
 checked against this list by `TestDirectDependenciesAreAllowlisted`; adding a
 module needs a new ADR and an update of that test. Versions of
-`github.com/justusschock/go-*` modules are managed in lockstep with those
+`github.com/justusperillieux/go-*` modules are managed in lockstep with those
 libraries' releases; Dependabot proposes updates of everything else weekly.
 
 ## Consequences

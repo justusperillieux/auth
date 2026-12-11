@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 )
 
 const defaultMaxTokenBytes = 8 << 10

@@ -87,4 +87,4 @@ as is.
 
 ## Links
 
-- github.com/justusschock/distributed-coordination
+- github.com/justusperillieux/distributed-coordination

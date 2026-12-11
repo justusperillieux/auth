@@ -11,10 +11,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
-	authoauth2 "github.com/justusschock/auth/authentication/oauth2"
-	authoidc "github.com/justusschock/auth/authentication/oidc"
-	"github.com/justusschock/auth/internal/authtest"
+	"github.com/justusperillieux/auth/authentication"
+	authoauth2 "github.com/justusperillieux/auth/authentication/oauth2"
+	authoidc "github.com/justusperillieux/auth/authentication/oidc"
+	"github.com/justusperillieux/auth/internal/authtest"
 	"golang.org/x/oauth2"
 )
 

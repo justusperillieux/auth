@@ -34,7 +34,7 @@ protocol-neutral interfaces instead of a framework.
 ## Installation
 
 ```sh
-go get github.com/justusschock/auth@latest
+go get github.com/justusperillieux/auth@latest
 ```
 
 Requires Go 1.26 or later.
@@ -138,7 +138,7 @@ through. `jwt.Verifier` rejects every non-JWT credential, so place it last.
 
 ## Packages
 
-Module path: `github.com/justusschock/auth`. The module root has no Go
+Module path: `github.com/justusperillieux/auth`. The module root has no Go
 package; import the packages below.
 
 | Package | Purpose |
@@ -182,7 +182,7 @@ Packages under `internal/` are not part of the API and may change at any time.
 - **Concurrency.** Authenticators, providers and in-memory stores are safe for
   concurrent use (given concurrency-safe stores you supply). Single-use state
   relies on atomic `Consume` in the store contracts; session rotation is
-  serialized by a [distributed-coordination](https://github.com/justusschock/distributed-coordination)
+  serialized by a [distributed-coordination](https://github.com/justusperillieux/distributed-coordination)
   lease and a fenced compare-and-swap. Blocking operations take a
   `context.Context` and honour cancellation.
 - **Storage is yours.** Each stateful package defines a small `Store`
@@ -195,7 +195,7 @@ Packages under `internal/` are not part of the API and may change at any time.
 
 - [docs/README.md](docs/README.md): the product requirements (PRD) and
   architecture decision records (ADRs), including the security model.
-- API reference on [pkg.go.dev](https://pkg.go.dev/github.com/justusschock/auth).
+- API reference on [pkg.go.dev](https://pkg.go.dev/github.com/justusperillieux/auth).
 
 ## Contributing
 

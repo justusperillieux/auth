@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/justusschock/auth/authorization"
+	"github.com/justusperillieux/auth/authorization"
 )
 
 type staticPolicies []byte

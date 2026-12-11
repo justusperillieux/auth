@@ -7,8 +7,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/justusschock/auth/authentication"
-	coordination "github.com/justusschock/distributed-coordination"
+	"github.com/justusperillieux/auth/authentication"
+	coordination "github.com/justusperillieux/distributed-coordination"
 )
 
 const (

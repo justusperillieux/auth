@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/justusschock/auth/authentication"
-	"github.com/justusschock/auth/authentication/middleware"
+	"github.com/justusperillieux/auth/authentication"
+	"github.com/justusperillieux/auth/authentication/middleware"
 )
 
 const secretToken = "dtc_secretsecretsecretsecret"

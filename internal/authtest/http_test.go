@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/justusschock/auth/internal/authtest"
+	"github.com/justusperillieux/auth/internal/authtest"
 )
 
 func TestClientServesHandlerInMemory(t *testing.T) {

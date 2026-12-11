@@ -22,8 +22,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/justusschock/auth/authentication"
-	authoidc "github.com/justusschock/auth/authentication/oidc"
+	"github.com/justusperillieux/auth/authentication"
+	authoidc "github.com/justusperillieux/auth/authentication/oidc"
 	xoauth2 "golang.org/x/oauth2"
 )
 

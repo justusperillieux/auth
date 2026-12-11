@@ -22,7 +22,7 @@ import (
 	"unicode/utf8"
 
 	cedarsdk "github.com/cedar-policy/cedar-go"
-	"github.com/justusschock/auth/authorization"
+	"github.com/justusperillieux/auth/authorization"
 )
 
 // actionType is the Cedar entity type of every authorization.Action.

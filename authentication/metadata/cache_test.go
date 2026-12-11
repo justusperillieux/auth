@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	authmetadata "github.com/justusschock/auth/authentication/metadata"
-	cache "github.com/justusschock/cache"
+	authmetadata "github.com/justusperillieux/auth/authentication/metadata"
+	cache "github.com/justusperillieux/cache"
 )
 
 // FR-AUTH-24

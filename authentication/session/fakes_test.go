@@ -6,8 +6,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/justusschock/auth/authentication/session"
-	coordination "github.com/justusschock/distributed-coordination"
+	"github.com/justusperillieux/auth/authentication/session"
+	coordination "github.com/justusperillieux/distributed-coordination"
 )
 
 type recordingCoordinator struct {
