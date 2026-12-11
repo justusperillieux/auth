@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 )
 
 // FR-AUTH-01

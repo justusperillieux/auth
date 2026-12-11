@@ -6,7 +6,7 @@ import (
 
 	cedarsdk "github.com/cedar-policy/cedar-go"
 	"github.com/cedar-policy/cedar-go/ast"
-	"github.com/justusschock/auth/authorization"
+	"github.com/justusperillieux/auth/authorization"
 )
 
 // Effect is what a matching Policy does with a request.

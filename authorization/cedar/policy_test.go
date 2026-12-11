@@ -7,8 +7,8 @@ import (
 	"testing"
 
 	cedarsdk "github.com/cedar-policy/cedar-go"
-	"github.com/justusschock/auth/authorization"
-	authcedar "github.com/justusschock/auth/authorization/cedar"
+	"github.com/justusperillieux/auth/authorization"
+	authcedar "github.com/justusperillieux/auth/authorization/cedar"
 )
 
 var (

@@ -18,7 +18,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 )
 
 const (

@@ -16,14 +16,14 @@ import (
 	"time"
 
 	crewjamsaml "github.com/crewjam/saml"
-	"github.com/justusschock/auth/authentication"
-	"github.com/justusschock/auth/authentication/apitoken"
-	authjwt "github.com/justusschock/auth/authentication/jwt"
-	"github.com/justusschock/auth/authentication/magiclink"
-	"github.com/justusschock/auth/authentication/middleware"
-	authsaml "github.com/justusschock/auth/authentication/saml"
-	"github.com/justusschock/auth/authorization"
-	authcedar "github.com/justusschock/auth/authorization/cedar"
+	"github.com/justusperillieux/auth/authentication"
+	"github.com/justusperillieux/auth/authentication/apitoken"
+	authjwt "github.com/justusperillieux/auth/authentication/jwt"
+	"github.com/justusperillieux/auth/authentication/magiclink"
+	"github.com/justusperillieux/auth/authentication/middleware"
+	authsaml "github.com/justusperillieux/auth/authentication/saml"
+	"github.com/justusperillieux/auth/authorization"
+	authcedar "github.com/justusperillieux/auth/authorization/cedar"
 )
 
 // NFR-AUTH-01

@@ -6,8 +6,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/justusschock/auth/authentication"
-	"github.com/justusschock/auth/authentication/sso"
+	"github.com/justusperillieux/auth/authentication"
+	"github.com/justusperillieux/auth/authentication/sso"
 )
 
 // FR-AUTH-23

@@ -6,10 +6,10 @@ import (
 	"time"
 
 	jwtlib "github.com/golang-jwt/jwt/v5"
-	"github.com/justusschock/auth/authentication"
-	authjwt "github.com/justusschock/auth/authentication/jwt"
-	"github.com/justusschock/auth/authorization"
-	authcedar "github.com/justusschock/auth/authorization/cedar"
+	"github.com/justusperillieux/auth/authentication"
+	authjwt "github.com/justusperillieux/auth/authentication/jwt"
+	"github.com/justusperillieux/auth/authorization"
+	authcedar "github.com/justusperillieux/auth/authorization/cedar"
 )
 
 // exampleKeys serves one HMAC key for every key ID.

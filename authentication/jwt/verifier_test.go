@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/justusschock/auth/authentication"
-	authjwt "github.com/justusschock/auth/authentication/jwt"
+	"github.com/justusperillieux/auth/authentication"
+	authjwt "github.com/justusperillieux/auth/authentication/jwt"
 )
 
 type staticKey struct {

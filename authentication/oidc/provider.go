@@ -32,7 +32,7 @@ import (
 	"unicode/utf8"
 
 	coreosoidc "github.com/coreos/go-oidc/v3/oidc"
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 	"golang.org/x/oauth2"
 )
 

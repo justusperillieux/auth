@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
+	"github.com/justusperillieux/auth/authentication"
 )
 
 type authenticatorFunc func(context.Context, authentication.Credential) (authentication.Principal, error)

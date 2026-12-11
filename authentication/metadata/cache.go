@@ -13,8 +13,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
-	cache "github.com/justusschock/cache"
+	"github.com/justusperillieux/auth/authentication"
+	cache "github.com/justusperillieux/cache"
 )
 
 // Document is the subset of provider metadata this module uses.

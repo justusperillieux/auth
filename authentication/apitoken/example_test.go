@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/justusschock/auth/authentication"
-	"github.com/justusschock/auth/authentication/apitoken"
+	"github.com/justusperillieux/auth/authentication"
+	"github.com/justusperillieux/auth/authentication/apitoken"
 )
 
 func ExampleManager() {

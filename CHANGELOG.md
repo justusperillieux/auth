@@ -8,6 +8,12 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+### Changed
+
+- The module path is now `github.com/justusperillieux/auth`. Update imports
+  from `github.com/justusschock/auth`.
+- Requires `github.com/justusperillieux/cache` v0.2.0, `github.com/justusperillieux/concurrency` v0.2.0, `github.com/justusperillieux/distributed-coordination` v0.2.0 and `github.com/justusperillieux/messaging` v0.2.0, their first releases at the new path.
+
 ## [0.2.0] - 2026-10-25
 
 ### Added
@@ -65,6 +71,6 @@ First public release.
 
 Requires Go 1.26 or newer.
 
-[Unreleased]: https://github.com/justusschock/auth/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/justusschock/auth/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/justusschock/auth/releases/tag/v0.1.0
+[Unreleased]: https://github.com/justusperillieux/auth/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/justusperillieux/auth/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/justusperillieux/auth/releases/tag/v0.1.0

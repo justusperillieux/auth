@@ -67,7 +67,7 @@ No behaviour is added or changed before the documents that govern it say so.
 
 ## Layout
 
-Single module `github.com/justusschock/auth`; the root holds only
+Single module `github.com/justusperillieux/auth`; the root holds only
 module-level tests and the README example.
 
 - `authentication/`: neutral contracts (`Credential`, `Principal`,

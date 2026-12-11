@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/justusschock/auth/authentication"
-	"github.com/justusschock/auth/authentication/middleware"
+	"github.com/justusperillieux/auth/authentication"
+	"github.com/justusperillieux/auth/authentication/middleware"
 )
 
 // staticAuthenticator accepts one fixed bearer token.
