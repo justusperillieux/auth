@@ -8,6 +8,16 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-11
+
+### Changed
+
+- Update sibling module dependencies:
+  - `cache` v0.2.1.
+  - `concurrency` v0.4.0.
+  - `distributed-coordination` v0.2.1.
+  - `messaging` v0.2.1.
+
 ## [0.4.0] - 2026-12-11
 
 ### Added
@@ -81,7 +91,8 @@ First public release.
 
 Requires Go 1.26 or newer.
 
-[Unreleased]: https://github.com/justusperillieux/auth/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/justusperillieux/auth/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/justusperillieux/auth/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/justusperillieux/auth/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/justusperillieux/auth/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/justusperillieux/auth/compare/v0.1.0...v0.2.0
