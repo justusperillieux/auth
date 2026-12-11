@@ -284,3 +284,38 @@ func manyContext(count int) any {
 	}
 	return values
 }
+
+// FR-AUTH-29
+func TestEngineUsesConfiguredActionType(t *testing.T) {
+	policies := staticPolicies(`@id("read") permit(principal, action == App::Action::"read", resource);`)
+	engine, err := authcedar.New(authcedar.Options{Policies: policies, Entities: emptyEntities{}, ActionType: "App::Action"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	permit, err := engine.Authorize(context.Background(), request("read", nil))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !permit.Allowed {
+		t.Fatalf("namespaced action decision = %#v, want allowed", permit)
+	}
+
+	defaultType := newEngine(t, policies, emptyEntities{})
+	denied, err := defaultType.Authorize(context.Background(), request("read", nil))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if denied.Allowed {
+		t.Fatalf("default action type matched an App::Action policy: %#v", denied)
+	}
+}
+
+// FR-AUTH-29
+func TestEngineRejectsInvalidActionType(t *testing.T) {
+	for _, actionType := range []string{"Verb", "App::Verb", "App::", "::Action", "1App::Action", "App::Action::"} {
+		_, err := authcedar.New(authcedar.Options{Policies: staticPolicies(basicPolicies), Entities: emptyEntities{}, ActionType: actionType})
+		if !errors.Is(err, authorization.ErrInvalidConfiguration) {
+			t.Errorf("New(ActionType=%q) error = %v, want %v", actionType, err, authorization.ErrInvalidConfiguration)
+		}
+	}
+}

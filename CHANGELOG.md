@@ -8,6 +8,14 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-11
+
+### Added
+
+- `cedar.Options.ActionType` sets the Cedar entity type of request actions, so
+  engines can evaluate namespaced schemas such as `App::Action::"read"`
+  (ADR-0013). The default stays `Action`.
+
 ## [0.3.0] - 2026-12-11
 
 ### Changed
@@ -73,7 +81,8 @@ First public release.
 
 Requires Go 1.26 or newer.
 
-[Unreleased]: https://github.com/justusperillieux/auth/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/justusperillieux/auth/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/justusperillieux/auth/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/justusperillieux/auth/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/justusperillieux/auth/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/justusperillieux/auth/releases/tag/v0.1.0

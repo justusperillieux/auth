@@ -120,7 +120,9 @@ for _, action := range []string{"read", "delete"} {
 `jwt.KeySource` and `authorization.EntitySource`; see the example file.
 `authcedar.Policies` builds simple policies from the same `Principal`,
 `Action` and `Resource` values a request uses; other policies are Cedar text
-from your own `authorization.PolicySource`. More runnable examples live
+from your own `authorization.PolicySource`. For a namespaced Cedar schema, set
+`authcedar.Options.ActionType` (for example `"App::Action"`) so requests use
+`App::Action::"read"`; such policies are Cedar text. More runnable examples live
 next to the packages (for example `apitoken.ExampleManager` and
 `middleware.ExampleHTTP`).
 

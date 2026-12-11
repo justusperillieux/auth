@@ -25,7 +25,7 @@ import (
 	"github.com/justusperillieux/auth/authorization"
 )
 
-// actionType is the Cedar entity type of every authorization.Action.
+// actionType is the default Cedar entity type of an authorization.Action.
 const actionType = "Action"
 
 const (
@@ -43,21 +43,35 @@ const (
 type Options struct {
 	Policies authorization.PolicySource
 	Entities authorization.EntitySource
+	// ActionType is the Cedar entity type of every request action, for
+	// example "App::Action" for policies that use App::Action::"read". It
+	// must be "Action" or end in "::Action"; empty selects "Action".
+	// Structured Policies always render the default type, so use Cedar text
+	// for policies over a namespaced action type.
+	ActionType string
 }
 
 // Engine evaluates Cedar policies against request-scoped entities. It is safe
 // for concurrent use when its sources are.
 type Engine struct {
-	policies authorization.PolicySource
-	entities authorization.EntitySource
+	policies   authorization.PolicySource
+	entities   authorization.EntitySource
+	actionType string
 }
 
-// New validates the required policy and entity sources.
+// New validates the required policy and entity sources and the action type.
 func New(options Options) (*Engine, error) {
 	if options.Policies == nil || options.Entities == nil {
 		return nil, authorization.ErrInvalidConfiguration
 	}
-	return &Engine{policies: options.Policies, entities: options.Entities}, nil
+	action := options.ActionType
+	if action == "" {
+		action = actionType
+	}
+	if !validActionType(action) {
+		return nil, authorization.ErrInvalidConfiguration
+	}
+	return &Engine{policies: options.Policies, entities: options.Entities, actionType: action}, nil
 }
 
 // Authorize evaluates one request. Every ambiguous or invalid input fails
@@ -71,7 +85,7 @@ func (e *Engine) Authorize(ctx context.Context, request authorization.Request) (
 	if err != nil {
 		return authorization.Decision{}, err
 	}
-	action, err := entityUID(actionType, request.Action.ID)
+	action, err := entityUID(e.actionType, request.Action.ID)
 	if err != nil {
 		return authorization.Decision{}, err
 	}
@@ -150,6 +164,12 @@ func entityUID(entityType, id string) (cedarsdk.EntityUID, error) {
 		return cedarsdk.EntityUID{}, authorization.ErrInvalidRequest
 	}
 	return cedarsdk.NewEntityUID(cedarsdk.EntityType(entityType), cedarsdk.String(id)), nil
+}
+
+// validActionType reports whether value is a valid entity type whose last
+// component is Action, as Cedar requires for action entities.
+func validActionType(value string) bool {
+	return validEntityType(value) && (value == actionType || strings.HasSuffix(value, "::"+actionType))
 }
 
 func validEntityType(value string) bool {
